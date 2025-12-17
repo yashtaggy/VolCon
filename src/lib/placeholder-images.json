@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A group of diverse volunteers happily working together outdoors.",
+      "imageUrl": "https://images.unsplash.com/photo-1706806595136-5afefb45da1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2b2x1bnRlZXJzJTIwY29tbXVuaXR5fGVufDB8fHx8MTc2NTgzNjY3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "volunteers community"
+    },
+    {
+      "id": "mission",
+      "description": "Close up on hands planting a small seedling.",
+      "imageUrl": "https://images.unsplash.com/photo-1652040004005-249f3db952ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoYW5kcyUyMHBsYW50aW5nfGVufDB8fHx8MTc2NTk0MjQ2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hands planting"
+    },
+    {
+      "id": "login-background",
+      "description": "A bright, welcoming community center hallway.",
+      "imageUrl": "https://images.unsplash.com/photo-1515168833906-d2a3b82b302a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21tdW5pdHklMjBjZW50ZXJ8ZW58MHx8fHwxNzY1OTQyNDY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community center"
+    },
+    {
+      "id": "event-community",
+      "description": "People gathered at a local park for a community festival.",
+      "imageUrl": "https://images.unsplash.com/photo-1759911082543-7602ce5b4431?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tbXVuaXR5JTIwZmVzdGl2YWx8ZW58MHx8fHwxNzY1ODkyMjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community festival"
+    },
+    {
+      "id": "event-environment",
+      "description": "Volunteers cleaning up a beach, holding trash bags.",
+      "imageUrl": "https://images.unsplash.com/photo-1565803974275-dccd2f933cbb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZWFjaCUyMGNsZWFudXB8ZW58MHx8fHwxNzY1OTEyMTgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach cleanup"
+    },
+    {
+      "id": "event-health",
+      "description": "A person donating blood with a smiling nurse nearby.",
+      "imageUrl": "https://images.unsplash.com/photo-1615461066159-fea0960485d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxibG9vZCUyMGRvbmF0aW9ufGVufDB8fHx8MTc2NTgyMTIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blood donation"
+    },
+    {
+      "id": "event-education",
+      "description": "A volunteer reading a book to a group of children in a library.",
+      "imageUrl": "https://images.unsplash.com/photo-1540151812223-c30b3fab58e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hpbGRyZW4lMjByZWFkaW5nfGVufDB8fHx8MTc2NTgzODExMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children reading"
+    },
+    {
+      "id": "event-animals",
+      "description": "A volunteer petting a dog in an animal shelter.",
+      "imageUrl": "https://images.unsplash.com/photo-1542715234-4bafcfc68bd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YW5pbWFsJTIwc2hlbHRlcnxlbnwwfHx8fDE3NjU4MjEyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "animal shelter"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Profile picture of a smiling woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1711645169736-53327e726205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY1ODM0NTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Profile picture of a smiling man.",
+      "imageUrl": "https://images.unsplash.com/photo-1623184663110-89ba5b565eb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2NTg2NjU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    }
+  ]
 }
